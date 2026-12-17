@@ -1,0 +1,64 @@
+{
+  "id": "wooden-dojo-02",
+  "name": "Dojo Multinivel",
+  "theme": "dojo",
+  "tileSize": 32,
+  "gridCols": 38,
+  "gridRows": 22,
+  "platforms": [
+    { "id": "ground-base", "col": 8, "row": 19, "widthCols": 22, "heightRows": 1, "kind": "solid" },
+    { "id": "lower-room-ceiling", "col": 14, "row": 16, "widthCols": 10, "kind": "oneWay" },
+    { "id": "lower-center-divider", "col": 18, "row": 17, "widthCols": 2, "heightRows": 2, "kind": "solid" },
+
+    { "id": "left-outer-wall", "col": 8, "row": 13, "widthCols": 1, "heightRows": 6, "kind": "solid" },
+    { "id": "left-shaft-step", "col": 9, "row": 16, "widthCols": 2, "kind": "oneWay" },
+    { "id": "right-outer-wall", "col": 29, "row": 13, "widthCols": 1, "heightRows": 6, "kind": "solid" },
+    { "id": "right-shaft-step", "col": 27, "row": 16, "widthCols": 2, "kind": "oneWay" },
+
+    { "id": "mid-wing-far-left", "col": 5, "row": 13, "widthCols": 3, "kind": "oneWay" },
+    { "id": "mid-wing-inner-left", "col": 11, "row": 13, "widthCols": 4, "kind": "oneWay" },
+    { "id": "mid-center-shrine", "col": 17, "row": 13, "widthCols": 4, "heightRows": 1, "kind": "solid" },
+    { "id": "mid-wing-inner-right", "col": 23, "row": 13, "widthCols": 4, "kind": "oneWay" },
+    { "id": "mid-wing-far-right", "col": 30, "row": 13, "widthCols": 3, "kind": "oneWay" },
+
+    { "id": "upper-outer-drop-l", "col": 6, "row": 10, "widthCols": 2, "kind": "oneWay" },
+    { "id": "upper-outer-drop-r", "col": 30, "row": 10, "widthCols": 2, "kind": "oneWay" },
+
+    { "id": "upper-long-floor", "col": 7, "row": 8, "widthCols": 24, "kind": "oneWay" },
+    { "id": "upper-center-divider", "col": 18, "row": 6, "widthCols": 2, "heightRows": 2, "kind": "solid" },
+    { "id": "upper-room-roof", "col": 14, "row": 5, "widthCols": 10, "kind": "oneWay" },
+
+    { "id": "attic-wing-left", "col": 8, "row": 3, "widthCols": 6, "kind": "oneWay" },
+    { "id": "attic-wing-right", "col": 24, "row": 3, "widthCols": 6, "kind": "oneWay" },
+    { "id": "crown-roof-bridge", "col": 14, "row": 2, "widthCols": 10, "kind": "oneWay" }
+  ],
+  "spawnPoints": [
+    { "col": 16, "row": 19 },
+    { "col": 21, "row": 19 },
+    { "col": 16, "row": 8 },
+    { "col": 21, "row": 8 },
+    { "col": 12, "row": 13 },
+    { "col": 25, "row": 13 },
+    { "col": 10, "row": 8 },
+    { "col": 27, "row": 8 }
+  ],
+  "weaponSpawners": [
+    { "id": "wpn-lower-room-l", "col": 17, "row": 19, "respawnSeconds": 7, "deliveryMode": "direct" },
+    { "id": "wpn-lower-room-r", "col": 20, "row": 19, "respawnSeconds": 7, "deliveryMode": "direct" },
+    { "id": "wpn-lower-ceiling-mid", "col": 18, "row": 16, "respawnSeconds": 8, "fixedItemKind": "shotgun", "deliveryMode": "mixed" },
+    { "id": "wpn-wing-far-l", "col": 7, "row": 13, "respawnSeconds": 8, "deliveryMode": "crate" },
+    { "id": "wpn-wing-in-l", "col": 13, "row": 13, "respawnSeconds": 8, "deliveryMode": "direct" },
+    { "id": "wpn-shrine-center", "col": 18, "row": 13, "respawnSeconds": 9, "fixedItemKind": "netgun", "deliveryMode": "direct" },
+    { "id": "wpn-wing-in-r", "col": 24, "row": 13, "respawnSeconds": 8, "deliveryMode": "direct" },
+    { "id": "wpn-wing-far-r", "col": 30, "row": 13, "respawnSeconds": 8, "deliveryMode": "crate" },
+    { "id": "wpn-upper-room-l", "col": 17, "row": 8, "respawnSeconds": 7, "deliveryMode": "crate" },
+    { "id": "wpn-upper-room-r", "col": 20, "row": 8, "respawnSeconds": 7, "deliveryMode": "crate" },
+    { "id": "wpn-upper-roof-l", "col": 15, "row": 5, "respawnSeconds": 8, "fixedItemKind": "magnum", "deliveryMode": "direct" },
+    { "id": "wpn-upper-roof-m", "col": 18, "row": 5, "respawnSeconds": 8, "fixedItemKind": "helmet", "deliveryMode": "direct" },
+    { "id": "wpn-upper-roof-r", "col": 22, "row": 5, "respawnSeconds": 8, "fixedItemKind": "plasma", "deliveryMode": "direct" }
+  ],
+  "mysteryBlocks": [
+    { "id": "mb-shrine-center", "col": 18, "row": 10, "rechargeSeconds": 7 },
+    { "id": "mb-crown-center", "col": 18, "row": 2, "rechargeSeconds": 8 }
+  ]
+}

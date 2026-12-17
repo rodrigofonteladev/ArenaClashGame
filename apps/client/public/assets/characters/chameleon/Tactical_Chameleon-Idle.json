@@ -1,0 +1,69 @@
+{
+  "character": {
+    "id": "f7960801-3777-4510-9ebb-fa3528d15266",
+    "name": "Idle",
+    "prompt": "cute chaotic tactical anthropomorphic chameleon mercenary standing upright on two legs, bright lime green scales, big expressive cartoon eyes, dark tactical utility vest and belt, curled chameleon tail, empty hands unarmed, crisp arcade 2D platformer pixel art",
+    "size": {
+      "width": 48,
+      "height": 48
+    },
+    "directions": 8,
+    "view": "side"
+  },
+  "spritesheet": {
+    "path": "Tactical_Chameleon-Idle.png",
+    "cell_size": {
+      "width": 68,
+      "height": 68
+    },
+    "sheet_size": {
+      "width": 544,
+      "height": 272
+    },
+    "columns": 8,
+    "pivot": "cell-center",
+    "rows": [
+      {
+        "row": 0,
+        "type": "rotations",
+        "frame_count": 8,
+        "directions": [
+          "south",
+          "south-east",
+          "east",
+          "north-east",
+          "north",
+          "north-west",
+          "west",
+          "south-west"
+        ]
+      },
+      {
+        "row": 1,
+        "type": "animation",
+        "frame_count": 6,
+        "animation": "run",
+        "animation_group_id": "5dabcbe0-3433-4efd-a548-11fd9996b521",
+        "direction": "east"
+      },
+      {
+        "row": 2,
+        "type": "animation",
+        "frame_count": 4,
+        "animation": "wall_slide",
+        "animation_group_id": "6cde1de3-9f10-40a3-89aa-7807b856f58f",
+        "direction": "east"
+      },
+      {
+        "row": 3,
+        "type": "animation",
+        "frame_count": 4,
+        "animation": "slide",
+        "animation_group_id": "c82683da-95e0-420b-aa2a-98d933269817",
+        "direction": "east"
+      }
+    ]
+  },
+  "export_version": "1.0",
+  "export_date": "2026-12-12T02:47:15.114365+00:00"
+}

@@ -1,0 +1,100 @@
+{
+  "id": "crimson-vault-03",
+  "name": "Bóveda Carmesí",
+  "theme": "crimson",
+  "tileSize": 32,
+  "gridCols": 38,
+  "gridRows": 22,
+  "platforms": [
+    { "id": "left-boundary-wall", "col": 0, "row": 0, "widthCols": 1, "heightRows": 22, "kind": "solid" },
+    { "id": "right-boundary-wall", "col": 37, "row": 0, "widthCols": 1, "heightRows": 22, "kind": "solid" },
+
+    { "id": "bottom-center-spawn", "col": 15, "row": 21, "widthCols": 8, "heightRows": 1, "kind": "solid" },
+    { "id": "bottom-pedestal-l-top", "col": 14, "row": 19, "widthCols": 2, "heightRows": 1, "kind": "solid" },
+    { "id": "bottom-pedestal-l-stem", "col": 14, "row": 20, "widthCols": 1, "heightRows": 1, "kind": "solid" },
+    { "id": "bottom-pedestal-r-top", "col": 22, "row": 19, "widthCols": 2, "heightRows": 1, "kind": "solid" },
+    { "id": "bottom-pedestal-r-stem", "col": 23, "row": 20, "widthCols": 1, "heightRows": 1, "kind": "solid" },
+
+    { "id": "bottom-left-pillar", "col": 3, "row": 16, "widthCols": 1, "heightRows": 4, "kind": "solid" },
+    { "id": "bottom-left-bracket", "col": 2, "row": 16, "widthCols": 1, "kind": "oneWay" },
+    { "id": "bottom-left-bridge", "col": 4, "row": 19, "widthCols": 7, "heightRows": 1, "kind": "solid" },
+    { "id": "bottom-left-inner-lip", "col": 10, "row": 18, "widthCols": 2, "heightRows": 1, "kind": "solid" },
+
+    { "id": "bottom-right-pillar", "col": 34, "row": 16, "widthCols": 1, "heightRows": 4, "kind": "solid" },
+    { "id": "bottom-right-bracket", "col": 35, "row": 16, "widthCols": 1, "kind": "oneWay" },
+    { "id": "bottom-right-bridge", "col": 27, "row": 19, "widthCols": 7, "heightRows": 1, "kind": "solid" },
+    { "id": "bottom-right-inner-lip", "col": 26, "row": 18, "widthCols": 2, "heightRows": 1, "kind": "solid" },
+
+    { "id": "lower-center-deck", "col": 15, "row": 16, "widthCols": 8, "heightRows": 1, "kind": "solid" },
+
+    { "id": "midlow-left-step", "col": 6, "row": 15, "widthCols": 2, "heightRows": 1, "kind": "solid" },
+    { "id": "midlow-left-post", "col": 8, "row": 13, "widthCols": 1, "heightRows": 3, "kind": "solid" },
+    { "id": "midlow-left-deck", "col": 9, "row": 13, "widthCols": 4, "heightRows": 1, "kind": "solid" },
+    { "id": "midlow-left-cap", "col": 12, "row": 12, "widthCols": 1, "heightRows": 1, "kind": "solid" },
+    { "id": "wall-perch-low-l", "col": 1, "row": 13, "widthCols": 1, "kind": "oneWay" },
+
+    { "id": "midlow-right-step", "col": 30, "row": 15, "widthCols": 2, "heightRows": 1, "kind": "solid" },
+    { "id": "midlow-right-post", "col": 29, "row": 13, "widthCols": 1, "heightRows": 3, "kind": "solid" },
+    { "id": "midlow-right-deck", "col": 25, "row": 13, "widthCols": 4, "heightRows": 1, "kind": "solid" },
+    { "id": "midlow-right-cap", "col": 25, "row": 12, "widthCols": 1, "heightRows": 1, "kind": "solid" },
+    { "id": "wall-perch-low-r", "col": 36, "row": 13, "widthCols": 1, "kind": "oneWay" },
+
+    { "id": "upmid-left-low", "col": 2, "row": 10, "widthCols": 3, "heightRows": 1, "kind": "solid" },
+    { "id": "upmid-left-post", "col": 5, "row": 8, "widthCols": 1, "heightRows": 3, "kind": "solid" },
+    { "id": "upmid-left-deck", "col": 6, "row": 8, "widthCols": 3, "heightRows": 1, "kind": "solid" },
+    { "id": "upmid-left-outer", "col": 1, "row": 7, "widthCols": 2, "heightRows": 1, "kind": "solid" },
+    { "id": "upmid-left-catwalk", "col": 10, "row": 8, "widthCols": 2, "kind": "oneWay" },
+
+    { "id": "upmid-right-low", "col": 33, "row": 10, "widthCols": 3, "heightRows": 1, "kind": "solid" },
+    { "id": "upmid-right-post", "col": 32, "row": 8, "widthCols": 1, "heightRows": 3, "kind": "solid" },
+    { "id": "upmid-right-deck", "col": 29, "row": 8, "widthCols": 3, "heightRows": 1, "kind": "solid" },
+    { "id": "upmid-right-outer", "col": 35, "row": 7, "widthCols": 2, "heightRows": 1, "kind": "solid" },
+    { "id": "upmid-right-catwalk", "col": 26, "row": 8, "widthCols": 2, "kind": "oneWay" },
+
+    { "id": "vault-sanctuary-floor", "col": 15, "row": 10, "widthCols": 8, "kind": "oneWay" },
+    { "id": "vault-l-pillar-foot", "col": 13, "row": 8, "widthCols": 2, "heightRows": 1, "kind": "solid" },
+    { "id": "vault-l-pillar-post", "col": 14, "row": 6, "widthCols": 1, "heightRows": 2, "kind": "solid" },
+    { "id": "vault-r-pillar-foot", "col": 23, "row": 8, "widthCols": 2, "heightRows": 1, "kind": "solid" },
+    { "id": "vault-r-pillar-post", "col": 23, "row": 6, "widthCols": 1, "heightRows": 2, "kind": "solid" },
+
+    { "id": "top-left-girder", "col": 4, "row": 4, "widthCols": 5, "heightRows": 1, "kind": "solid" },
+    { "id": "top-left-perch", "col": 11, "row": 4, "widthCols": 2, "kind": "oneWay" },
+    { "id": "top-right-girder", "col": 29, "row": 4, "widthCols": 5, "heightRows": 1, "kind": "solid" },
+    { "id": "top-right-perch", "col": 25, "row": 4, "widthCols": 2, "kind": "oneWay" },
+    { "id": "top-center-crown", "col": 17, "row": 3, "widthCols": 4, "heightRows": 1, "kind": "solid" }
+  ],
+  "spawnPoints": [
+    { "col": 16, "row": 21 },
+    { "col": 21, "row": 21 },
+    { "col": 6, "row": 19 },
+    { "col": 31, "row": 19 },
+    { "col": 18, "row": 21 },
+    { "col": 19, "row": 21 },
+    { "col": 10, "row": 13 },
+    { "col": 27, "row": 13 }
+  ],
+  "doors": [
+    { "id": "door-upper-vault-l", "col": 15, "row": 8, "heightRows": 2 },
+    { "id": "door-upper-vault-r", "col": 22, "row": 8, "heightRows": 2 },
+    { "id": "door-lower-vault-l", "col": 15, "row": 14, "heightRows": 2 },
+    { "id": "door-lower-vault-r", "col": 22, "row": 14, "heightRows": 2 }
+  ],
+  "specialChests": [
+    { "id": "chest-crimson-vault", "col": 18, "row": 10, "respawnSeconds": 18 }
+  ],
+  "weaponSpawners": [
+    { "id": "wpn-bottom-l-crate", "col": 10, "row": 18, "respawnSeconds": 8, "deliveryMode": "crate" },
+    { "id": "wpn-bottom-r-crate", "col": 27, "row": 18, "respawnSeconds": 8, "deliveryMode": "crate" },
+    { "id": "wpn-lower-center", "col": 18, "row": 16, "respawnSeconds": 8, "deliveryMode": "mixed" },
+    { "id": "wpn-midlow-l-crate", "col": 12, "row": 12, "respawnSeconds": 9, "deliveryMode": "crate" },
+    { "id": "wpn-midlow-r-crate", "col": 25, "row": 12, "respawnSeconds": 9, "deliveryMode": "crate" },
+    { "id": "wpn-upmid-l", "col": 3, "row": 10, "respawnSeconds": 8, "deliveryMode": "direct" },
+    { "id": "wpn-upmid-r", "col": 34, "row": 10, "respawnSeconds": 8, "deliveryMode": "mixed" },
+    { "id": "wpn-top-l", "col": 6, "row": 4, "respawnSeconds": 9, "deliveryMode": "mixed" },
+    { "id": "wpn-top-r", "col": 31, "row": 4, "respawnSeconds": 9, "deliveryMode": "mixed" },
+    { "id": "wpn-top-crown-armor", "col": 18, "row": 3, "respawnSeconds": 12, "fixedItemKind": "chestplate", "deliveryMode": "direct" }
+  ],
+  "mysteryBlocks": [
+    { "id": "mb-center-pod", "col": 18, "row": 13, "rechargeSeconds": 8 }
+  ]
+}

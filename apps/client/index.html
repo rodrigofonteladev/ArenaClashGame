@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Camo & Quack Clash — Arena 2D Online</title>
+    <link rel="stylesheet" href="/src/ui/arena.css" />
+  </head>
+  <body>
+    <div id="game-root">
+      <div id="pixi-container"></div>
+
+      <div class="hud-top">
+        <div class="hud-card">
+          <span class="brand-title">Arena Clash</span>
+          <span id="round-status" class="round-badge">Ronda 1</span>
+        </div>
+
+        <div id="scoreboard" class="hud-card scoreboard"></div>
+
+        <div class="hud-card controls-actions">
+          <span id="net-status" class="net-badge hidden"></span>
+          <button id="btn-copy-link" class="hud-btn accent hidden">🔗 Copiar enlace</button>
+          <button id="btn-leave" class="hud-btn hidden">🚪 Salir</button>
+          <button id="btn-open-lobby" class="hud-btn accent">🌐 Online</button>
+          <button id="btn-open-char" class="hud-btn accent">🎭 Personaje</button>
+          <button id="btn-open-keys" class="hud-btn accent">⌨️ Controles</button>
+          <button id="btn-p2-mode" class="hud-btn">P2: Bot IA</button>
+          <button id="btn-add-bot" class="hud-btn">+ Bot</button>
+          <button id="btn-mode-4p" class="hud-btn">Sala: 4 Slots</button>
+          <button id="btn-next-map" class="hud-btn">Mapa ⏭️</button>
+          <button id="btn-sfx" class="hud-btn">🔊 SFX</button>
+        </div>
+      </div>
+
+      <div id="center-banner" class="center-banner"></div>
+
+      <!-- Lobby Modal: local practice or online rooms -->
+      <div id="modal-lobby" class="modal-backdrop open">
+        <div class="modal-panel">
+          <div class="modal-header">
+            <h2>🎮 Arena Clash — ¿Cómo quieres jugar?</h2>
+          </div>
+
+          <div class="lobby-field">
+            <label for="lobby-name">Tu nombre</label>
+            <input id="lobby-name" class="text-input" maxlength="16" placeholder="Jugador" />
+          </div>
+
+          <div class="lobby-actions">
+            <button id="btn-lobby-create" class="big-btn primary">🌐 Crear sala online</button>
+            <button id="btn-lobby-local" class="big-btn">🤖 Práctica local (bots)</button>
+          </div>
+
+          <div class="lobby-divider">— o entra a la sala de un amigo —</div>
+
+          <div class="lobby-field">
+            <label for="lobby-code">Código de sala</label>
+            <input
+              id="lobby-code"
+              class="text-input code-input"
+              maxlength="4"
+              placeholder="ABCD"
+              autocomplete="off"
+            />
+          </div>
+          <button id="btn-lobby-join" class="big-btn" style="width: 100%">Unirme a la sala</button>
+          <div id="lobby-error" class="lobby-error"></div>
+        </div>
+      </div>
+
+      <!-- Character Selection Modal -->
+      <div id="modal-character" class="modal-backdrop">
+        <div class="modal-panel">
+          <div class="modal-header">
+            <h2>🎭 Elegir Personaje y Apariencia</h2>
+            <button id="btn-close-char" class="close-btn">✕ Cerrar</button>
+          </div>
+
+          <div class="section-label">Tu Luchador (Jugador 1)</div>
+          <div class="char-grid">
+            <div id="card-duck" class="char-card" data-species="outlaw_duck">
+              <div class="sprite-preview-box">
+                <div
+                  class="sprite-crop"
+                  style="background-image: url('/assets/characters/outlaw_duck/Outlaw_Duck-Idle.png')"
+                ></div>
+              </div>
+              <h3>Pato Forajido</h3>
+              <p>Sombrero de ala ancha, morral y auténtico grito ¡CUAC!</p>
+            </div>
+
+            <div id="card-chameleon" class="char-card" data-species="chameleon">
+              <div class="sprite-preview-box">
+                <div
+                  class="sprite-crop"
+                  style="background-image: url('/assets/characters/chameleon/Tactical_Chameleon-Idle.png')"
+                ></div>
+              </div>
+              <h3>Camaleón Táctico</h3>
+              <p>Chaleco mercenario, cola enroscada y grito ¡KRRK!</p>
+            </div>
+          </div>
+
+          <div class="section-label">Variante de Color (Jugador 1)</div>
+          <div id="palette-picker" class="palette-row"></div>
+
+          <div class="section-label">Personajes de Bots / Rivales</div>
+          <div class="player-tabs">
+            <button class="tab-btn" data-bot-roster="mixed">Mixtos (Patos + Camaleones)</button>
+            <button class="tab-btn" data-bot-roster="outlaw_duck">Todos Patos</button>
+            <button class="tab-btn" data-bot-roster="chameleon">Todos Camaleones</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Keybindings Configuration Modal -->
+      <div id="modal-keys" class="modal-backdrop">
+        <div class="modal-panel">
+          <div class="modal-header">
+            <h2>⌨️ Configuración de Controles</h2>
+            <button id="btn-close-keys" class="close-btn">✕ Cerrar</button>
+          </div>
+
+          <div class="player-tabs">
+            <button id="tab-keys-p1" class="tab-btn active">Controles Jugador 1</button>
+            <button id="tab-keys-p2" class="tab-btn">Controles Jugador 2 (Local)</button>
+          </div>
+
+          <div id="keybind-list" class="keybind-list"></div>
+
+          <div class="modal-footer">
+            <button id="btn-reset-keys" class="hud-btn">Restablecer por Defecto</button>
+            <span style="font-size: 12px; color: #94a3b8"
+              >Elige una acción y pulsa cualquier tecla o botón del Mouse (Esc cancelar)</span
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

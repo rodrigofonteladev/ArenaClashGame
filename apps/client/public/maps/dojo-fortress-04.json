@@ -1,0 +1,92 @@
+{
+  "id": "dojo-fortress-04",
+  "name": "Fortaleza Dojo",
+  "theme": "dojo",
+  "tileSize": 32,
+  "gridCols": 38,
+  "gridRows": 22,
+  "platforms": [
+    { "id": "west-ground-floor", "col": 1, "row": 19, "widthCols": 18, "heightRows": 1, "kind": "solid" },
+    { "id": "west-shed-wall", "col": 1, "row": 15, "widthCols": 1, "heightRows": 4, "kind": "solid" },
+    { "id": "west-shed-roof", "col": 1, "row": 14, "widthCols": 5, "heightRows": 1, "kind": "solid" },
+    { "id": "west-shed-lintel", "col": 5, "row": 15, "widthCols": 1, "heightRows": 2, "kind": "solid" },
+
+    { "id": "courtyard-garden-floor", "col": 19, "row": 19, "widthCols": 5, "heightRows": 1, "kind": "solid" },
+    { "id": "courtyard-curb-l", "col": 19, "row": 18, "widthCols": 1, "heightRows": 1, "kind": "solid" },
+    { "id": "courtyard-curb-r", "col": 23, "row": 18, "widthCols": 1, "heightRows": 1, "kind": "solid" },
+
+    { "id": "east-ground-floor", "col": 24, "row": 19, "widthCols": 13, "heightRows": 1, "kind": "solid" },
+
+    { "id": "west-climbing-shaft", "col": 8, "row": 3, "widthCols": 1, "heightRows": 13, "kind": "solid" },
+    { "id": "shaft-step-1", "col": 9, "row": 16, "widthCols": 1, "kind": "oneWay" },
+    { "id": "shaft-step-2", "col": 9, "row": 13, "widthCols": 1, "kind": "oneWay" },
+    { "id": "shaft-step-3", "col": 9, "row": 10, "widthCols": 1, "kind": "oneWay" },
+    { "id": "shaft-step-4", "col": 9, "row": 7, "widthCols": 1, "kind": "oneWay" },
+    { "id": "shaft-step-5", "col": 9, "row": 4, "widthCols": 1, "kind": "oneWay" },
+
+    { "id": "dojo-f2-west", "col": 11, "row": 14, "widthCols": 9, "heightRows": 1, "kind": "solid" },
+    { "id": "dojo-f2-east", "col": 23, "row": 14, "widthCols": 9, "heightRows": 1, "kind": "solid" },
+    { "id": "dojo-f1-east-lintel", "col": 31, "row": 15, "widthCols": 1, "heightRows": 2, "kind": "solid" },
+    { "id": "dojo-f2-east-lintel", "col": 31, "row": 11, "widthCols": 1, "heightRows": 1, "kind": "solid" },
+
+    { "id": "dojo-f3-main", "col": 11, "row": 10, "widthCols": 17, "heightRows": 1, "kind": "solid" },
+    { "id": "dojo-f3-stair-hatch", "col": 29, "row": 11, "widthCols": 1, "kind": "oneWay" },
+    { "id": "dojo-f3-east-lip", "col": 30, "row": 10, "widthCols": 2, "heightRows": 1, "kind": "solid" },
+    { "id": "dojo-f3-mid-lintel", "col": 19, "row": 7, "widthCols": 1, "heightRows": 1, "kind": "solid" },
+    { "id": "dojo-f3-east-lintel", "col": 31, "row": 7, "widthCols": 1, "heightRows": 1, "kind": "solid" },
+
+    { "id": "dojo-f4-west", "col": 11, "row": 6, "widthCols": 9, "heightRows": 1, "kind": "solid" },
+    { "id": "dojo-f4-skybridge", "col": 20, "row": 6, "widthCols": 3, "kind": "oneWay" },
+    { "id": "dojo-f4-east", "col": 23, "row": 6, "widthCols": 9, "heightRows": 1, "kind": "solid" },
+
+    { "id": "dojo-roof-west", "col": 11, "row": 3, "widthCols": 9, "heightRows": 1, "kind": "solid" },
+    { "id": "dojo-roof-skybridge", "col": 20, "row": 3, "widthCols": 3, "kind": "oneWay" },
+    { "id": "dojo-roof-east", "col": 23, "row": 3, "widthCols": 9, "heightRows": 1, "kind": "solid" },
+    { "id": "dojo-roof-eave-east", "col": 32, "row": 4, "widthCols": 2, "kind": "oneWay" },
+
+    { "id": "east-tree-branch-1", "col": 34, "row": 16, "widthCols": 2, "kind": "oneWay" },
+    { "id": "east-tree-branch-2", "col": 35, "row": 13, "widthCols": 2, "kind": "oneWay" },
+    { "id": "east-tree-branch-3", "col": 34, "row": 10, "widthCols": 2, "kind": "oneWay" },
+    { "id": "east-tree-branch-4", "col": 33, "row": 7, "widthCols": 2, "kind": "oneWay" }
+  ],
+  "spawnPoints": [
+    { "col": 9, "row": 19 },
+    { "col": 33, "row": 19 },
+    { "col": 27, "row": 14 },
+    { "col": 27, "row": 3 },
+    { "col": 14, "row": 14 },
+    { "col": 14, "row": 10 },
+    { "col": 15, "row": 6 },
+    { "col": 15, "row": 3 }
+  ],
+  "doors": [
+    { "id": "door-west-shed", "col": 5, "row": 17, "heightRows": 2 },
+    { "id": "door-f1-east", "col": 31, "row": 17, "heightRows": 2 },
+    { "id": "door-f2-east", "col": 31, "row": 12, "heightRows": 2 },
+    { "id": "door-f3-mid", "col": 19, "row": 8, "heightRows": 2 },
+    { "id": "door-f3-east", "col": 31, "row": 8, "heightRows": 2 },
+    { "id": "door-f4-vault", "col": 26, "row": 4, "heightRows": 2 }
+  ],
+  "specialChests": [
+    { "id": "chest-dojo-vault", "col": 29, "row": 6, "respawnSeconds": 18 }
+  ],
+  "weaponSpawners": [
+    { "id": "wpn-west-shed-armor", "col": 3, "row": 19, "respawnSeconds": 11, "fixedItemKind": "chestplate", "deliveryMode": "direct" },
+    { "id": "wpn-ground-west", "col": 14, "row": 19, "respawnSeconds": 8, "deliveryMode": "mixed" },
+    { "id": "wpn-ground-east", "col": 27, "row": 19, "respawnSeconds": 8, "deliveryMode": "mixed" },
+    { "id": "wpn-f2-west", "col": 14, "row": 14, "respawnSeconds": 8, "deliveryMode": "crate" },
+    { "id": "wpn-f2-east", "col": 25, "row": 14, "respawnSeconds": 8, "deliveryMode": "mixed" },
+    { "id": "wpn-f3-west", "col": 16, "row": 10, "respawnSeconds": 8, "deliveryMode": "direct" },
+    { "id": "wpn-f3-east", "col": 24, "row": 10, "respawnSeconds": 8, "deliveryMode": "mixed" },
+    { "id": "wpn-f4-west", "col": 15, "row": 6, "respawnSeconds": 9, "deliveryMode": "crate" },
+    { "id": "wpn-roof-west", "col": 15, "row": 3, "respawnSeconds": 9, "deliveryMode": "mixed" },
+    { "id": "wpn-shaft-top", "col": 8, "row": 3, "respawnSeconds": 10, "deliveryMode": "direct" }
+  ],
+  "mysteryBlocks": [
+    { "id": "mb-dojo-courtyard", "col": 21, "row": 12, "rechargeSeconds": 8 }
+  ],
+  "trees": [
+    { "col": 21, "baseRow": 19, "trunkHeightRows": 3, "canopyWidthCols": 3, "canopyHeightRows": 3 },
+    { "col": 35, "baseRow": 19, "trunkHeightRows": 11, "canopyWidthCols": 3, "canopyHeightRows": 3 }
+  ]
+}
