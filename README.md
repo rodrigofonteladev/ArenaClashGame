@@ -2,6 +2,8 @@
 
 Shooter 2D multijugador estilo Arena Todos contra Todos (*Free-For-All*) jugable directamente en cualquier navegador web sin instalación, diseñado bajo **Clean Architecture** y con arte Pixel Art 100 % original generado mediante **PixelLab MCP**.
 
+**[Juega Arena Clash en tu navegador](https://arenaclashgame.onrender.com)** · Disponible en Render.
+
 ## Arquitectura Limpia (Monorepo)
 
 - **`packages/domain` (`@arena/domain`)**: Entidades puras, físicas deterministas a 60 Hz (`Fighter`, `Projectile`, `WeaponCrate`, `MysteryBlock`, `ArenaMap`) y eventos de dominio, con **0 dependencias externas**.
